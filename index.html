@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="myloto-version" content="1.0.8"><meta name="theme-color" content="#131920"><meta name="apple-mobile-web-app-title" content="MyLoto"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16.png"><link rel="apple-touch-icon" sizes="180x180" href="./icons/dark-180.png" id="ios-icon"><title>MyLoto · Experimental Lab</title><style>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="myloto-version" content="1.1.0"><meta name="theme-color" content="#131920"><meta name="apple-mobile-web-app-title" content="MyLoto"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16.png"><link rel="apple-touch-icon" sizes="180x180" href="./icons/dark-180.png" id="ios-icon"><title>MyLoto · Experimental Lab</title><style>
 :root{color-scheme:dark;--bg:#101419;--surface:#171e25;--panel:#1d2630;--line:#2b3744;--text:#edf2f7;--muted:#a8b7c7;--accent:#aee88a;--ink:#152514;--warn:#f0c77a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,sans-serif}header{position:sticky;top:0;z-index:4;background:#131920;border-bottom:1px solid var(--line)}.top,.nav,main,footer{max-width:1240px;margin:auto;padding-inline:clamp(12px,3vw,36px)}.top{display:flex;align-items:center;justify-content:space-between;padding-block:14px;gap:10px}.logo{display:flex;align-items:center;gap:12px}.mark{display:grid;place-items:center;border-radius:12px;background:var(--accent);color:var(--ink);width:40px;height:40px;font-size:18px;font-weight:850}.brand{font-size:21px;font-weight:750}.subtitle,.eyebrow,small,.muted{color:var(--muted)}.subtitle{font-size:12px}.nav{display:flex;gap:6px;overflow:auto;scrollbar-width:thin;padding-bottom:8px}button,input,select{font:inherit;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--text);padding:9px 12px;min-height:41px}button{cursor:pointer;font-weight:650}button:hover:not(:disabled){border-color:var(--accent)}button:disabled{opacity:.45;cursor:default}.nav button{white-space:nowrap;background:transparent;border-color:transparent}.nav button[aria-current="page"]{color:var(--accent);background:#26352b}.primary{background:var(--accent);color:var(--ink);border-color:transparent}input[type=checkbox]{min-height:auto;accent-color:var(--accent)}main{padding-block:26px;min-height:65vh}footer{padding-block:20px;border-top:1px solid var(--line);color:var(--muted)}h1,h2,h3,p{margin:0}h1{font-size:clamp(29px,5vw,46px);letter-spacing:-.045em}h2{font-size:20px}h3{font-size:16px}p{line-height:1.5}.intro{margin-bottom:20px}.intro p{margin-top:7px;color:var(--muted)}.stack{display:grid;gap:15px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:12px}.wide{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}.hero{background:linear-gradient(115deg,#25352d 0%,#171e25 80%)}.hero .balls{margin:18px 0}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}.metric{font-size:24px;font-weight:750;margin-top:5px}.actions{display:flex;align-items:end;flex-wrap:wrap;gap:8px}.actions label{display:grid;gap:4px;max-width:100%}input,select{max-width:100%;min-width:0}label{color:var(--muted)}.balls{display:inline-flex;gap:5px;flex-wrap:wrap;vertical-align:middle}.ball{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#2f4336;color:#dbf4d7;border:1px solid #55785d;font-weight:750;font-variant-numeric:tabular-nums}.ball:nth-child(6){background:#344257;border-color:#6583a1;color:#e5f1ff}.banner{margin-bottom:14px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;color:var(--muted)}.warning{color:var(--warn)}.scroll{overflow:auto}.scroll table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:650}.chart{display:flex;align-items:end;gap:2px;height:146px;margin:10px 0;min-width:510px}.chart button{height:var(--h);min-height:2px;flex:1;padding:0;position:relative;border:0;border-radius:3px;background:#72af78;margin-bottom:19px}.chart button span{position:absolute;bottom:-19px;left:50%;transform:translateX(-50%);font-size:9px;font-weight:normal}.matrix{display:grid;grid-template-columns:repeat(40,14px);width:max-content;margin:10px 0}.matrix button{width:14px;height:14px;min-height:0;padding:0;border-radius:0;border:1px solid #121c20;background:rgb(calc(25 + var(--v)*110) calc(40 + var(--v)*170) calc(44 + var(--v)*80))}.listline{display:flex;justify-content:space-between;align-items:center;gap:8px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chips label{display:flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:8px;padding:5px 8px}progress{width:100%;accent-color:var(--accent)}a{color:var(--accent)}details{margin-top:10px}summary{cursor:pointer}svg{width:100%;min-width:340px;height:200px}fieldset{border:1px solid var(--line);border-radius:10px}#message:empty{display:none}@media(max-width:550px){.top{align-items:start}.top small{max-width:125px;text-align:right}.card{padding:12px}.actions>*{min-width:0}.nav{gap:0}.nav button{padding:7px 10px}.ball{width:27px;height:27px}}
 header{padding-top:env(safe-area-inset-top)}footer{padding-bottom:max(20px,env(safe-area-inset-bottom))}[hidden]{display:none!important}
 :root{--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px);--header-height:116px}
@@ -251,7 +251,7 @@ const dec=(x,k=3)=>x==null?'—':x.toFixed(k);
 const balls=a=>'<span class="balls">'+a.map(n=>'<span class="ball">'+esc(n)+'</span>').join('')+'</span>';
 const table=(head,body)=>'<div class="scroll'+(head.length>=4?' wide-table':'')+'"><table><thead><tr>'+head.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody>'+body.map(row=>'<tr>'+row.map((x,i)=>'<td data-label="'+esc(head[i])+'">'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 const init=validate(snapshot.draws);
-let state={...init,predictions:snapshot.predictions,active:Object.fromEntries(methods.map(m=>[m.id,true])),saved:[],tickets:[],historySynced:false,next:snapshot.next||'',sync:false,drawsSynced:false,tab:0,result:snapshot.result||null,busy:false,draft:[],fx:{year:'',month:'',type:'',q:''},page:0,window:0,metric:6,rankFrom:'',rankTo:'',rankScore:1};
+let state={...init,predictions:snapshot.predictions,active:Object.fromEntries(methods.map(m=>[m.id,true])),saved:[],tickets:[],historySynced:false,sync:false,drawsSynced:false,tab:0,result:snapshot.result||null,busy:false,draft:[],fx:{year:'',month:'',type:'',q:''},page:0,window:0,metric:6,rankFrom:'',rankTo:'',rankScore:1};
 const flash=(s,error=false)=>{$('#message').textContent=s;$('#message').classList.toggle('warning',error);};
 const apiOrigin='https://caajrctjlxehhofuwhag.supabase.co';
 const publicKey="sb_publishable_9MJ6QZaJ13nfuwYJyLZSmA_WAh0Rret";
@@ -287,12 +287,17 @@ async function drawRequest(method='GET', data){
  if(method==='POST'){
   if(data.confirmed!=='on')throw Error('Confirmă sursa oficială.');
   const {date,type,n,source}=data;
-  return api(path,{method,access,body:{date,type,n,source}});
+  if (!date || date>today()) throw Error('Rezultatul poate fi salvat în ziua extragerii sau ulterior.');
+  if (n.length!==6 || new Set(n).size!==6 || n.some(x=>!Number.isInteger(x)||x<1||x>40)) {
+   throw Error('Introdu șase numere distincte între 1 și 40, în ordinea extragerii.');
+  }
+  const super_noroc=superNumber(data.superNoroc);
+  return api(path,{method,access,body:{date,type,n,source,super_noroc}});
  }
  const draws=[];
  let lastId=0;
  for(;;){
-  const rows=await api(path+'?select=id,date,type,n,source,validation&order=id.asc&limit=500&id=gt.'+lastId,{access});
+  const rows=await api(path+'?select=id,date,type,n,source,validation,super_noroc&order=id.asc&limit=500&id=gt.'+lastId,{access});
   if(!rows.length)break;
   draws.push(...rows);lastId=rows.at(-1).id;
  }
@@ -323,7 +328,7 @@ async function refresh(){
  const access=await token();
  const [predictions,tickets,tests]=await Promise.all([
   readHistory('predictions','id,date,algorithm,n,version,created_at',access),
-  readHistory('tickets','id,date,n,created_at,ticket_group,variant',access),
+  readHistory('tickets','id,date,n,created_at,ticket_group,variant,super_noroc_start,super_noroc_end',access),
   readHistory('backtests','id,result,created_at',access)
  ]);
  state.predictions=predictions.map(p=>({...p,...outcome(p.date,p.n),id:p.algorithm}));
@@ -370,7 +375,11 @@ async function write(action,data){
 }
 const supported=()=>methods.filter(m=>m.id==='A00'||state.active[m.id]);
 const last=()=>state.valid.at(-1);
-const official=()=>state.next>=today()?state.next:'';
+function upcomingTicketDate(){
+ const current=today();
+ return state.tickets.reduce((next,ticket)=>
+  ticket.date>=current&&ticket.m6===null&&(!next||ticket.date<next)?ticket.date:next,'');
+}
 const legend=x=>'<div class="eyebrow">'+x+'</div>';
 const metric=(name,value)=>'<article class="card">'+legend(name)+'<div class="metric">'+esc(value)+'</div></article>';
 const card=x=>'<section class="card">'+x+'</section>';
@@ -400,12 +409,88 @@ function render(){
  if(!session){root.innerHTML=header('Autentificare MyLoto','Folosește contul Supabase autorizat pentru MyLoto.')+card('<form id="login" class="actions"><label>E-mail<input name="email" type="email" autocomplete="username" required></label><label>Parolă<input name="password" type="password" autocomplete="current-password" required></label><button class="primary">Intră în MyLoto</button></form>');return;}
  root.innerHTML=[home,predictions,draws,stats,algorithms,testing,ranking,playedTickets][state.tab]();
 }
+const categories=['','I','II','III','IV','V'];
+const superLabel=n=>'<p>Super Noroc <strong>'+esc(n||'—')+'</strong></p>';
+function superNumber(value){
+ const n=(value||'').trim();
+ if(n&&!/^\d{6}$/.test(n))throw Error('Numărul Super Noroc trebuie să conțină exact șase cifre.');
+ return n||null;
+}
+function superScore(first,last,winning){
+ if(!first||!winning)return null;
+ const count=((Number(last||first)-Number(first)+1000000)%1000000)+1;
+ const wins=Array(6).fill(0);
+ for(let i=0;i<count;i++){
+  const candidate=String((Number(first)+i)%1000000).padStart(6,'0');
+  for(let length=6;length>=2;length--){
+   if(candidate.startsWith(winning.slice(0,length))||candidate.endsWith(winning.slice(-length))){
+    wins[7-length]++;
+    break;
+   }
+  }
+ }
+ return wins;
+}
+function ticketVerdict(ticket){
+ if(ticket.m6===null)return 'În așteptarea rezultatului';
+ const category=ticket.m5===5?1:ticket.m6===5?2:ticket.m6===4?3:0;
+ return category?'Câștig · Categoria '+categories[category]:'Necâștigătoare';
+}
+function superTicket(ticket){
+ const first=ticket.super_noroc_start,last=ticket.super_noroc_end;
+ if(!first)return '';
+ const result=state.valid.find(d=>d.date===ticket.date&&d.type==='Principală')?.super_noroc;
+ const wins=superScore(first,last,result);
+ const summary=wins?.flatMap((count,i)=>count?['Categoria '+categories[i]+(count>1?' × '+count:'')]:[]);
+ const status=!wins?'În așteptarea rezultatului':summary.length?'Câștig · '+summary.join(', '):'Necâștigător';
+ return '<p>Super Noroc <strong>'+esc(first)+(last&&last!==first?'–'+esc(last):'')+'</strong> · '+status+'</p>';
+}
+function closestPredictions(draw){
+ const localDate=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Bucharest'});
+ const eligible=state.predictions.filter(p=>p.date===draw.date&&Number.isFinite(Date.parse(p.created_at))&&
+  localDate.format(new Date(p.created_at))<draw.date);
+ const scored=eligible.map(p=>({p,hits:draw.n.filter(n=>p.n.includes(n))}));
+ const best=Math.max(...scored.map(x=>x.hits.length));
+ return scored.filter(x=>x.hits.length===best);
+}
+function drawForm(date=''){
+ const fixed=Boolean(date);
+ return '<form id="addDraw" class="stack">'+
+ (fixed?'<input type="hidden" name="date" value="'+esc(date)+'"><input type="hidden" name="type" value="Principală">':
+ '<div class="actions"><label>Data<input name="date" type="date" max="'+today()+'" required></label><label>Tip<select name="type"><option>Principală</option><option>Suplimentară</option></select></label></div>')+
+ '<label>Cele șase numere în ordinea extragerii<input name="n" required placeholder="Ex. 7 24 12 39 5 16"></label>'+
+ '<label>Super Noroc<input name="superNoroc" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" '+(fixed?'required':'')+'></label>'+
+ '<label>Link Loteria Română<input name="source" type="url" required></label>'+
+ '<label class="confirm-draw"><input name="confirmed" type="checkbox" required><span>Am verificat rezultatul oficial</span></label>'+
+ '<div><button class="primary" '+(!state.drawsSynced?'disabled':'')+'>Salvează rezultatul</button></div></form>';
+}
 function home(){
- const d=last(), real=realRanks(), lead=real[0];
- return header('Laborator Loto 5/40','Compară metodele de selecție cu o referință aleatorie.')+
- '<div class="stack"><div class="grid wide"><section class="card hero">'+legend('Ultima extragere din bază')+'<h2>'+fmt(d?.date)+'</h2><div>'+balls(d?.n||[])+'</div><small>'+esc(d?.type)+'</small></section>'+
- card(legend('Următoarea extragere')+'<div class="metric">'+(official()?fmt(official()):'Dată neconfirmată')+'</div><div class="actions" style="margin-top:12px"><button class="primary" data-action="refresh">Actualizează datele</button></div>'+
- '<details><summary>Confirmă data din programul oficial</summary><form class="actions" id="nextForm"><label>Dată<input name="date" type="date" required></label><label>Sursă Loteria Română<input name="source" type="url" required></label><button '+(!state.sync?'disabled':'')+'>Salvează</button></form></details>')+'</div>'+
+ const latest=last(), lead=realRanks()[0];
+ const byDate=state.tickets.slice().sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
+ const upcoming=upcomingTicketDate();
+ const ticket=byDate.find(t=>t.date===upcoming)||byDate[0];
+ const date=ticket?.date;
+ const groups=date?ticketHistory(state.tickets.filter(t=>t.date===date),true):'';
+ const result=state.valid.find(r=>r.date===date&&r.type==='Principală');
+ const closest=latest?closestPredictions(latest):[];
+ return header('Laborator Loto 5/40','Urmărește biletul jucat și rezultatele modelelor.')+
+ '<div class="stack"><div class="grid wide"><section class="card hero">'+legend('Biletul jucat')+
+ (date?'<h2>'+fmt(date)+'</h2>'+groups:'<p class="muted">Adaugă biletul pentru următoarea extragere.</p>')+
+ '<details '+(!date&&state.historySynced?'open':'')+'><summary>Adaugă bilet</summary>'+ticketForm(upcoming||today())+'</details></section>'+
+ card(legend('Rezultatul extragerii')+(date?'<h2>'+fmt(date)+'</h2>':'')+
+ (result?balls(result.n)+superLabel(result.super_noroc):
+ !date?'<p class="muted">Alege data când salvezi biletul.</p>':
+ date>today()?'<p class="muted">Poți introduce rezultatul în ziua extragerii, după publicare.</p>':
+ '<details open><summary>Adaugă rezultatul</summary>'+drawForm(date)+'</details>')+
+ '<div class="actions"><button data-action="refresh">Actualizează datele</button></div>')+'</div>'+
+ '<div class="grid wide">'+card(legend('Ultima extragere din bază')+
+ (latest?'<h2>'+fmt(latest.date)+'</h2>'+balls(latest.n)+'<p class="muted">'+esc(latest.type)+'</p>'+superLabel(latest.super_noroc):
+ '<p class="muted">Nu sunt extrageri încărcate.</p>'))+
+ card(legend('Cea mai apropiată predicție')+(closest.length?closest.map(({p,hits})=>{
+  const name=methods.find(m=>m.id===p.id)?.name;
+  return '<div class="ticket-history"><h3>'+esc(name?p.id+' · '+name:p.id)+'</h3>'+balls(p.n)+
+   '<p>'+hits.length+' din 5 potrivite '+balls(hits)+'</p></div>';
+ }).join(''):'<p class="muted">Nu există predicții salvate înainte de această extragere.</p>'))+'</div>'+
  '<div class="grid">'+metric('Extrageri valide',state.valid.length)+metric('Algoritmi activi',supported().length)+metric('Predicții evaluate',state.predictions.filter(p=>p.status==='Evaluată').length)+metric('Lider observat',lead?lead.id:'Date prospective insuficiente')+'</div>'+
  (state.excluded.length?card('<h2>Extrageri excluse</h2>'+table(['ID','Data','Motiv'],state.excluded.map(r=>[esc(r.id),fmt(r.date),esc(r.reason)]))):'')+'</div>';
 }
@@ -436,11 +521,14 @@ function ticketPayload(data){
   return {date:data.date,ticket_group:data.ticketGroup,variant,n};
  });
  if(!rows.length||rows[0].variant!=='A')throw Error('Introdu cel puțin varianta A.');
- return rows;
+ const first=superNumber(data.superStart),last=superNumber(data.superEnd);
+ if(last&&!first)throw Error('Introdu și primul număr Super Noroc.');
+ if(last&&((Number(last)-Number(first)+1000000)%1000000)>=64000)throw Error('Intervalul Super Noroc poate conține cel mult 64.000 de numere.');
+ return rows.map(row=>({...row,super_noroc_start:row.variant==='A'?first:null,super_noroc_end:row.variant==='A'?last:null}));
 }
-function ticketHistory(){
+function ticketHistory(tickets=state.tickets,compact=false){
  const groups=new Map();
- for(const ticket of state.tickets.slice().reverse()){
+ for(const ticket of tickets.slice().reverse()){
   const key=ticket.date+'|'+(ticket.ticket_group||ticket.id);
   if(!groups.has(key))groups.set(key,[]);
   groups.get(key).push(ticket);
@@ -448,17 +536,18 @@ function ticketHistory(){
  if(!groups.size)return '<p class="muted">Poți salva și bilete din extrageri trecute.</p>';
  return [...groups.values()].map(rows=>{
   const variants=rows.slice().sort((a,b)=>(a.variant||'A').localeCompare(b.variant||'A'));
-  return '<section class="ticket-history"><h3>Bilet · '+fmt(variants[0].date)+'</h3><ul class="ticket-rows">'+variants.map(t=>{
+  return '<section class="ticket-history">'+(compact?'':'<h3>Bilet · '+fmt(variants[0].date)+'</h3>')+'<ul class="ticket-rows">'+variants.map(t=>{
    const score=esc(t.m5??'—')+' / '+esc(t.m6??'—');
    return '<li class="ticket-row"><span class="ticket-letter" aria-label="Varianta '+esc(t.variant||'A')+'">'+esc(t.variant||'A')+'</span>'+
    '<span class="ticket-numbers">'+balls(t.n)+'</span><span class="ticket-score" aria-label="Potriviri pe primele 5 și toate 6: '+score+'">'+score+'</span>'+
-   '<small class="ticket-status">'+esc(t.status)+'</small>'+(t.notes?'<small class="ticket-note">'+esc(t.notes)+'</small>':'')+'</li>';
-  }).join('')+'</ul></section>';
+   '<small class="ticket-status">'+esc(ticketVerdict(t))+'</small>'+(t.notes?'<small class="ticket-note">'+esc(t.notes)+'</small>':'')+'</li>';
+  }).join('')+'</ul>'+superTicket(variants[0])+'</section>';
  }).join('');
 }
-function ticketForm(){
- return '<form id="saveTicket" class="stack"><div class="actions"><label>Data extragerii<input type="date" name="date" value="'+esc(last()?.date||today())+'" required></label></div>'+
+function ticketForm(date=upcomingTicketDate()||last()?.date||today()){
+ return '<form id="saveTicket" class="stack"><div class="actions"><label>Data extragerii<input type="date" name="date" value="'+esc(date)+'" required></label></div>'+
  ticketVariants.map((v,i)=>'<div class="actions ticket-variant" data-variant="'+v+'" '+(i?'hidden':'')+'><label>Varianta '+v+'<input name="n'+v+'" placeholder="Cinci numere separate prin spațiu sau virgulă" required '+(i?'disabled':'')+'></label></div>').join('')+
+ '<div class="actions"><label>Super Noroc (opțional)<input name="superStart" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="Primul număr"></label><label>Ultimul număr (pentru interval)<input name="superEnd" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6"></label></div>'+
  '<div class="actions"><button type="button" data-action="addTicketVariant">Adaugă varianta B</button><button type="button" data-action="removeTicketVariant" hidden>Elimină ultima variantă</button><button class="primary" '+(!state.historySynced?'disabled':'')+'>Salvează biletul</button></div></form>';
 }
 function changeTicketVariants(action){
@@ -483,7 +572,7 @@ function playedTickets(){
  card('<div class="listline"><h2>Istoric bilete</h2><small>Potriviri · 5 / 6</small></div>'+ticketHistory())+'</div>';
 }
 function predictions(){
- return header('Predicții','Poți genera inclusiv pentru azi. Predicțiile experimentale se salvează până în ziua anterioară extragerii.')+'<div class="stack">'+card('<form class="actions" id="generate" novalidate><label>Data extragerii<input type="date" name="date" min="'+today()+'" value="'+esc(state.target||official()||today())+'" required></label><label>Algoritm<select name="algorithm"><option value="all">Toți algoritmii activi</option>'+supported().map(m=>'<option value="'+m.id+'" '+(state.algorithm===m.id?'selected':'')+'>'+m.id+' · '+m.name+'</option>').join('')+'</select></label><button type="button" class="primary" data-action="generate">Generează</button><button type="button" data-action="evaluate" '+(!state.historySynced?'disabled':'')+'>Evaluează predicțiile</button></form>')+
+ return header('Predicții','Poți genera inclusiv pentru azi. Predicțiile experimentale se salvează până în ziua anterioară extragerii.')+'<div class="stack">'+card('<form class="actions" id="generate" novalidate><label>Data extragerii<input type="date" name="date" min="'+today()+'" value="'+esc(state.target||upcomingTicketDate()||today())+'" required></label><label>Algoritm<select name="algorithm"><option value="all">Toți algoritmii activi</option>'+supported().map(m=>'<option value="'+m.id+'" '+(state.algorithm===m.id?'selected':'')+'>'+m.id+' · '+m.name+'</option>').join('')+'</select></label><button type="button" class="primary" data-action="generate">Generează</button><button type="button" data-action="evaluate" '+(!state.historySynced?'disabled':'')+'>Evaluează predicțiile</button></form>')+
  (state.draft.length?card('<div id="generated" tabindex="-1" class="listline"><h2>Combinații pentru '+fmt(state.target)+'</h2><button data-action="saveP" '+(!state.historySynced||state.target<=today()?'disabled':'')+'>Salvează în Supabase</button></div>'+(state.target===today()?'<p class="muted">Combinație pentru azi, fără înregistrare în experiment.</p>':'')+table(['Algoritm','Combinație'],state.draft.map(p=>[p.id,balls(p.n)]))):'')+
  card('<h2>Istoric predicții</h2>'+predictionHistory())+'</div>';
 }
@@ -491,12 +580,12 @@ function draws(){
  const f=state.fx,n=f.q.trim().split(/[ ,]+/).filter(Boolean).map(Number);
  const a=state.valid.slice().reverse().filter(r=>(!f.year||r.date.startsWith(f.year))&&(!f.month||r.date.slice(5,7)===f.month)&&(!f.type||r.type===f.type)&&n.every(x=>r.n.includes(x)));
  const options=(values,current)=>'<option value="">Toate</option>'+values.map(x=>'<option '+(current===x?'selected':'')+'>'+x+'</option>').join('');
- return header('Extrageri','Rezultatele istorice, cu numerele în ordinea publicată.')+'<div class="stack">'+card('<form id="filter" class="actions"><label>An<select name="year">'+options([...new Set(state.valid.map(r=>r.date.slice(0,4)))].reverse(),f.year)+'</select></label><label>Lună<select name="month">'+options(Array.from({length:12},(_,i)=>String(i+1).padStart(2,'0')),f.month)+'</select></label><label>Tip<select name="type">'+options(['Principală','Suplimentară'],f.type)+'</select></label><label>Numere<input name="q" value="'+esc(f.q)+'" placeholder="Ex. 7, 24"></label><button>Filtrează</button></form><details><summary>Adaugă rezultat verificat manual</summary><form id="addDraw" class="actions"><label>Data<input name="date" type="date" required></label><label>Tip<select name="type"><option>Principală</option><option>Suplimentară</option></select></label><label>Cele șase numere în ordine<input name="n" required></label><label>Link Loteria Română<input name="source" type="url" required></label><label class="confirm-draw"><input name="confirmed" type="checkbox" required><span>Am confruntat rezultatul</span></label><button '+(!state.drawsSynced?'disabled':'')+'>Adaugă</button></form></details>')+
+ return header('Extrageri','Rezultatele istorice, cu numerele în ordinea publicată.')+'<div class="stack">'+card('<form id="filter" class="actions"><label>An<select name="year">'+options([...new Set(state.valid.map(r=>r.date.slice(0,4)))].reverse(),f.year)+'</select></label><label>Lună<select name="month">'+options(Array.from({length:12},(_,i)=>String(i+1).padStart(2,'0')),f.month)+'</select></label><label>Tip<select name="type">'+options(['Principală','Suplimentară'],f.type)+'</select></label><label>Numere<input name="q" value="'+esc(f.q)+'" placeholder="Ex. 7, 24"></label><button>Filtrează</button></form><details><summary>Adaugă rezultat verificat manual</summary>'+drawForm()+'</details>')+
  card('<div class="listline"><h2 class="draw-list-title">'+a.length+' rezultate</h2><div class="draw-pages"><button aria-label="Pagina anterioară" data-action="prev" '+(!state.page?'disabled':'')+'>‹</button><small>'+(a.length?state.page+1:0)+' / '+Math.ceil(a.length/30)+'</small><button aria-label="Pagina următoare" data-action="next" '+((state.page+1)*30>=a.length?'disabled':'')+'>›</button></div></div>'+
  (a.length?'<ul class="draw-list">'+a.slice(state.page*30,state.page*30+30).map(r=>{
  let source='';
  try{const link=new URL(r.source);if(link.protocol==='https:'&&['loto.ro','www.loto.ro'].includes(link.hostname))source='<a class="draw-source" href="'+esc(link.href)+'" target="_blank" rel="noopener noreferrer">Sursă</a>';}catch{}
- return '<li class="draw-item"><div class="draw-meta"><time datetime="'+esc(r.date)+'">'+fmt(r.date)+'</time><small>'+esc(r.type)+'</small>'+source+'</div>'+balls(r.n)+'</li>';
+ return '<li class="draw-item"><div class="draw-meta"><time datetime="'+esc(r.date)+'">'+fmt(r.date)+'</time><small>'+esc(r.type)+'</small>'+source+'</div>'+balls(r.n)+(r.super_noroc?superLabel(r.super_noroc):'')+'</li>';
  }).join('')+'</ul>':'<p class="muted">Nu există extrageri pentru filtrele alese.</p>'))+'</div>';
 }
 function stats(){
@@ -608,7 +697,6 @@ document.addEventListener('submit',async e=>{
  try{form.dataset.ticketGroup??=crypto.randomUUID();await write('saveTicket',{...data,ticketGroup:form.dataset.ticketGroup});}
  finally{button.disabled=!state.historySynced;}
  }
- if(id==='nextForm')await write('setNext',data);
  if(id==='addDraw'){const button=e.target.querySelector('button');button.disabled=true;try{await write('addDraw',{...data,n:data.n.trim().split(/[ ,]+/).map(Number)});}finally{button.disabled=!state.drawsSynced;}}
  if(id==='test'){
  if(state.busy)return;
